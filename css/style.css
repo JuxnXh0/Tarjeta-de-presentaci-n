@@ -1,0 +1,101 @@
+.col-foto img{
+    border-radius: 50%;
+    width: 200px;
+ }
+.tarjeta{
+    display: flex;
+    gap: 84px;
+    max-width: 565px;
+    margin: 235px auto;
+    padding: 30px;
+    background:lightyellow;
+    border-radius: 51px;
+    box-shadow: 42px 34px
+    rgba(0,0,0,0.1);
+}
+body{
+    background-color: #a18c88;
+    color: #0A2463;
+
+}
+.col-info{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.tecnologias{
+    display: flex;
+    gap:  10px;
+    list-style: none;
+    
+}
+.tecnologias li {
+      background: #FAC8CD;
+    color: #0A2463;
+    padding: 4px 12px ;
+    border-radius: 20px;
+    cursor: pointer;
+    /*propiedad a animar / Duracion / curva de velocidad */
+    transition: background-color 0.3s ease, transform 0.3s ease, color 0.3s ease;
+}
+
+}
+.tecnologias a {
+    background: #FAC8CD;
+    color: #0A2463;
+    padding: 4px 12px ;
+    border-radius: 20px;
+    cursor: pointer;
+    /*propiedad a animar / Duracion / curva de velocidad */
+    transition: background-color 0.3s ease, transform 0.3s ease, color 0.3s ease;
+}
+
+.tecnologias li:hover{
+    background: #85C7F2;
+    color: lightyellow;
+    font-size: 20px;
+    transform: translateX(8px);/* Desliza brevemente hacia la derecha*/
+    
+}
+.tecnologias a{
+     text-decoration: none;
+}
+
+h3 {
+    background: #FAC8CD;
+    color: #0A2463;
+    border-radius:20px;
+    cursor: progress ;
+     transition: background-color 0.3s ease, transform 0.3s ease, color 0.3s ease;
+    
+
+}
+h3:hover{
+    color: white;
+    background: #85C7F2;
+    font-size: 20px;
+    transition: translateX(10px);
+}
+.redes {
+ display: flex;
+ gap: 10px;
+ list-style: none;
+}
+.redes li {
+        background: #FAC8CD;
+    color: #0A2463;
+    padding: 4px 12px ;
+    border-radius: 20px;
+    cursor: pointer;
+   
+}
+.redes a{
+   text-decoration: none;   
+}
+.redes li:hover{ 
+     background: #85C7F2;
+    color: lightyellow;
+    font-size: 20px;
+    transform: translateX(8px);
+}
+
